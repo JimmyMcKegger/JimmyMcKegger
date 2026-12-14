@@ -4,7 +4,9 @@
 
 I specialise in solutions architecture for ecommerce. I design and build Shopify integrations that connect storefronts, APIs and the systems teams use to manage orders and support customers.
 
-I spent nearly eight years at Shopify, focusing on developer support and working directly with merchants on Shopify’s Professional Services team. I automated B2B budget management, event ticketing, early error reporting and customer support workflows. I also trained merchants and their support teams during Shopify migrations, both in person and remotely.
+I spent nearly eight years at Shopify in Developer Support and Professional Services. I worked directly with merchants and partners to build and audit Shopify Functions and checkout extensions.
+
+I automated B2B budget management, event ticketing, early error reporting and customer support workflows. I also trained merchants and their support teams during Shopify migrations, both in person and remotely.
 
 I offer consulting and hands-on training on process automation and AI integration for ecommerce teams.
 
